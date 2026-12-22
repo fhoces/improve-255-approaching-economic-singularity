@@ -1,0 +1,8 @@
+case,share,period,share_first,share_last,growth_percent_a_year,years_from_last_data,year_80
+main,information processing equipment plus intellectual property products (the authors' row 144),1960-2017,0.045724572,0.104874051,1.4564,139.52,2157
+other share,"typed column F of sheet Sheet1, 53 values with no label, read as 1960 to 2012",1960-2012,0.045818706,0.101224334,1.5243,135.62,2148
+other share,intellectual property products alone,1960-2017,0.027992799,0.071089671,1.6351,148.05,2166
+other share,information processing equipment alone,1960-2017,0.017731773,0.033784381,1.1309,279.82,2297
+other period,as main,1960-2012,0.045724572,0.104240307,1.5847,128.60,2141
+other period,as main,1990-2017,0.093362389,0.104874051,0.4306,471.83,2489
+other period,as main,"1960-1990 rate, from 2017",0.045724572,0.104874051,2.3795,85.39,2103

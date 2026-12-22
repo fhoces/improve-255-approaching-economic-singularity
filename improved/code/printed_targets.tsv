@@ -1,0 +1,45 @@
+table	place	printed	decimals	our_file	our_row	our_column
+Table 3, page 316	Non-farm business, line 1, trend, percent	-0.02	2	table3_ours.csv	R4	trend
+Table 3, page 316	Non-farm business, line 1, t of trend	-1.13	2	table3_ours.csv	R4	t_trend
+Table 3, page 316	Non-farm business, line 2, trend, percent	-0.15	2	table3_ours.csv	R5	trend
+Table 3, page 316	Non-farm business, line 2, t of trend	-9.80	2	table3_ours.csv	R5	t_trend
+Table 3, page 316	Non-farm business, line 2, trend since 1990, percent	0.36	2	table3_ours.csv	R2	break_1990
+Table 3, page 316	Non-farm business, line 2, t of trend since 1990	14.77	2	table3_ours.csv	R2	t_break_1990
+Table 3, page 316	Non-farm business, line 3, trend, percent	-0.11	2	table3_ours.csv	R6	trend
+Table 3, page 316	Non-farm business, line 3, t of trend	-9.07	2	table3_ours.csv	R6	t_trend
+Table 3, page 316	Non-farm business, line 3, trend since 2000, percent	0.45	2	table3_ours.csv	R3	break_2000
+Table 3, page 316	Non-farm business, line 3, t of trend since 2000	10.30	2	table3_ours.csv	R3	t_break_2000
+Table 3, page 316	Overall economy, line 1, trend, percent	-0.02	2	table3_ours.csv	R1	trend
+Table 3, page 316	Overall economy, line 1, t of trend	1.97	2	table3_ours.csv	R1	t_trend
+Table 3, page 316	Overall economy, line 2, trend, percent	-0.15	2	table3_ours.csv	R2	trend
+Table 3, page 316	Overall economy, line 2, t of trend	-14.52	2	table3_ours.csv	R2	t_trend
+Table 3, page 316	Overall economy, line 2, trend since 1990, percent	0.38	2	table3_ours.csv	R5	break_1990
+Table 3, page 316	Overall economy, line 2, t of trend since 1990	10.56	2	table3_ours.csv	R5	t_break_1990
+Table 3, page 316	Overall economy, line 3, trend, percent	-0.10	2	table3_ours.csv	R3	trend
+Table 3, page 316	Overall economy, line 3, t of trend	-9.48	2	table3_ours.csv	R3	t_trend
+Table 3, page 316	Overall economy, line 3, trend since 2000, percent	0.54	2	table3_ours.csv	R6	break_2000
+Table 3, page 316	Overall economy, line 3, t of trend since 2000	10.99	2	table3_ours.csv	R6	t_break_2000
+Table 5, page 318	Equipment, 1960, percent	17.57	2	table5_ours.csv	Equipment	1960
+Table 5, page 318	Equipment, 1990, percent	19.18	2	table5_ours.csv	Equipment	1990
+Table 5, page 318	Equipment, 2017, percent	14.88	2	table5_ours.csv	Equipment	2017
+Table 5, page 318	Nonresidential equipment, 1960, percent	17.34	2	table5_ours.csv	Nonresidential equipment	1960
+Table 5, page 318	Nonresidential equipment, 1990, percent	18.93	2	table5_ours.csv	Nonresidential equipment	1990
+Table 5, page 318	Nonresidential equipment, 2017, percent	14.75	2	table5_ours.csv	Nonresidential equipment	2017
+Table 5, page 318	Information processing equipment, 1960, percent	1.77	2	table5_ours.csv	Information processing equipment	1960
+Table 5, page 318	Information processing equipment, 1990, percent	4.48	2	table5_ours.csv	Information processing equipment	1990
+Table 5, page 318	Information processing equipment, 2017, percent	3.38	2	table5_ours.csv	Information processing equipment	2017
+Table 5, page 318	Computers and peripheral equipment, 1960, percent	0.02	2	table5_ours.csv	Computers and peripheral equipment	1960
+Table 5, page 318	Computers and peripheral equipment, 1990, percent	0.70	2	table5_ours.csv	Computers and peripheral equipment	1990
+Table 5, page 318	Computers and peripheral equipment, 2017, percent	0.56	2	table5_ours.csv	Computers and peripheral equipment	2017
+Table 5, page 318	Intellectual property products, 1960, percent	2.80	2	table5_ours.csv	Intellectual property products	1960
+Table 5, page 318	Intellectual property products, 1990, percent	4.85	2	table5_ours.csv	Intellectual property products	1990
+Table 5, page 318	Intellectual property products, 2017, percent	7.11	2	table5_ours.csv	Intellectual property products	2017
+Table 5, page 318	Nonresidential intellectual property products, 1960, percent	2.80	2	table5_ours.csv	Nonresidential intellectual property products	1960
+Table 5, page 318	Nonresidential intellectual property products, 1990, percent	4.85	2	table5_ours.csv	Nonresidential intellectual property products	1990
+Table 5, page 318	Nonresidential intellectual property products, 2017, percent	7.11	2	table5_ours.csv	Nonresidential intellectual property products	2017
+Table 5, page 318	Software, 1960, percent	0.01	2	table5_ours.csv	Software	1960
+Table 5, page 318	Software, 1990, percent	0.64	2	table5_ours.csv	Software	1990
+Table 5, page 318	Software, 2017, percent	1.42	2	table5_ours.csv	Software	2017
+Table 5, page 318	Research and development, 1960, percent	1.52	2	table5_ours.csv	Research and development	1960
+Table 5, page 318	Research and development, 1990, percent	3.01	2	table5_ours.csv	Research and development	1990
+Table 5, page 318	Research and development, 2017, percent	4.57	2	table5_ours.csv	Research and development	2017

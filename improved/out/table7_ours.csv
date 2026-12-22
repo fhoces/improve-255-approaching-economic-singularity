@@ -1,0 +1,8 @@
+test,verdict_word_as_typed_by_the_author,note,time_until_singularity_as_typed,our_calculation,our_years_from_last_data,our_year,code,input
+Test 1: Elasticity of substitution between capital and labor greater than one,Amibiguous,"author's judgment, not computed",x,,,,,
+Test 2: Accelerating productivity growth,Negative,"author's judgment, not computed",x,,,,,
+Test 3: Rising share of capital,Positive,"author's judgment, not computed",> 100 years,"capital share, corporate sector (main: the regression with +0.54 percent), break in trend in 2000, sample 1948-2018",107,2125,code/time_test3.R line 8,shares.wf1
+Test 3: Rising share of capital,Positive,"author's judgment, not computed",> 100 years,"capital share, overall economy, break in trend in 2000, sample 1948-2018",115,2133,code/time_test3.R line 8,shares.wf1
+Test 4: Accelerating rise in capital-output ratio,Negative,"author's judgment, not computed",x,,,,,
+Test 5: Share of information capital rising,Positive,"author's judgment, not computed",> 100 years,"information processing equipment plus intellectual property products (the authors' row 144), average growth 1960-2017",140,2157,code/time_test5.py line 45,"net-stock-capital-v5.xlsx, sheet Currcost"
+Test 6. Rising MFP in industries outside of information technologies because of mismeasurement,Negative,"author's judgment, not computed",x,,,,,

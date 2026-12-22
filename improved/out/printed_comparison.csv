@@ -1,0 +1,45 @@
+table,place_in_the_article,printed,ours,our_row,our_series,result
+"Table 3, page 316","Non-farm business, line 1, trend, percent",-0.02,-0.015466,R4,KSHARE_CORP,equal
+"Table 3, page 316","Non-farm business, line 1, t of trend",-1.13,-1.129685,R4,KSHARE_CORP,equal
+"Table 3, page 316","Non-farm business, line 2, trend, percent",-0.15,-0.150139,R5,KSHARE_CORP,equal
+"Table 3, page 316","Non-farm business, line 2, t of trend",-9.80,-9.803987,R5,KSHARE_CORP,equal
+"Table 3, page 316","Non-farm business, line 2, trend since 1990, percent",0.36,0.362826,R2,KSHARE_NATL,equal
+"Table 3, page 316","Non-farm business, line 2, t of trend since 1990",14.77,14.773018,R2,KSHARE_NATL,equal
+"Table 3, page 316","Non-farm business, line 3, trend, percent",-0.11,-0.105910,R6,KSHARE_CORP,equal
+"Table 3, page 316","Non-farm business, line 3, t of trend",-9.07,-9.073982,R6,KSHARE_CORP,equal
+"Table 3, page 316","Non-farm business, line 3, trend since 2000, percent",0.45,0.451834,R3,KSHARE_NATL,equal
+"Table 3, page 316","Non-farm business, line 3, t of trend since 2000",10.30,10.301784,R3,KSHARE_NATL,equal
+"Table 3, page 316","Overall economy, line 1, trend, percent",-0.02,-0.023206,R1,KSHARE_NATL,equal
+"Table 3, page 316","Overall economy, line 1, t of trend",1.97,-1.968773,R1,KSHARE_NATL,equal but for the sign
+"Table 3, page 316","Overall economy, line 2, trend, percent",-0.15,-0.151643,R2,KSHARE_NATL,equal
+"Table 3, page 316","Overall economy, line 2, t of trend",-14.52,-14.519669,R2,KSHARE_NATL,equal
+"Table 3, page 316","Overall economy, line 2, trend since 1990, percent",0.38,0.380442,R5,KSHARE_CORP,equal
+"Table 3, page 316","Overall economy, line 2, t of trend since 1990",10.56,10.564151,R5,KSHARE_CORP,equal
+"Table 3, page 316","Overall economy, line 3, trend, percent",-0.10,-0.099208,R3,KSHARE_NATL,equal
+"Table 3, page 316","Overall economy, line 3, t of trend",-9.48,-9.481466,R3,KSHARE_NATL,equal
+"Table 3, page 316","Overall economy, line 3, trend since 2000, percent",0.54,0.537689,R6,KSHARE_CORP,equal
+"Table 3, page 316","Overall economy, line 3, t of trend since 2000",10.99,10.990032,R6,KSHARE_CORP,equal
+"Table 5, page 318","Equipment, 1960, percent",17.57,17.569757,Equipment,,equal
+"Table 5, page 318","Equipment, 1990, percent",19.18,19.177836,Equipment,,equal
+"Table 5, page 318","Equipment, 2017, percent",14.88,14.876393,Equipment,,equal
+"Table 5, page 318","Nonresidential equipment, 1960, percent",17.34,17.344735,Nonresidential equipment,,equal
+"Table 5, page 318","Nonresidential equipment, 1990, percent",18.93,18.931015,Nonresidential equipment,,equal
+"Table 5, page 318","Nonresidential equipment, 2017, percent",14.75,14.752918,Nonresidential equipment,,equal
+"Table 5, page 318","Information processing equipment, 1960, percent",1.77,1.773177,Information processing equipment,,equal
+"Table 5, page 318","Information processing equipment, 1990, percent",4.48,4.482613,Information processing equipment,,equal
+"Table 5, page 318","Information processing equipment, 2017, percent",3.38,3.378438,Information processing equipment,,equal
+"Table 5, page 318","Computers and peripheral equipment, 1960, percent",0.02,0.018002,Computers and peripheral equipment,,equal
+"Table 5, page 318","Computers and peripheral equipment, 1990, percent",0.70,0.702971,Computers and peripheral equipment,,equal
+"Table 5, page 318","Computers and peripheral equipment, 2017, percent",0.56,0.559060,Computers and peripheral equipment,,equal
+"Table 5, page 318","Intellectual property products, 1960, percent",2.80,2.799280,Intellectual property products,,equal
+"Table 5, page 318","Intellectual property products, 1990, percent",4.85,4.853626,Intellectual property products,,equal
+"Table 5, page 318","Intellectual property products, 2017, percent",7.11,7.108967,Intellectual property products,,equal
+"Table 5, page 318","Nonresidential intellectual property products, 1960, percent",2.80,2.799280,Nonresidential intellectual property products,,equal
+"Table 5, page 318","Nonresidential intellectual property products, 1990, percent",4.85,4.853626,Nonresidential intellectual property products,,equal
+"Table 5, page 318","Nonresidential intellectual property products, 2017, percent",7.11,7.108967,Nonresidential intellectual property products,,equal
+"Table 5, page 318","Software, 1960, percent",0.01,0.009001,Software,,equal
+"Table 5, page 318","Software, 1990, percent",0.64,0.642047,Software,,equal
+"Table 5, page 318","Software, 2017, percent",1.42,1.423384,Software,,equal
+"Table 5, page 318","Research and development, 1960, percent",1.52,1.521152,Research and development,,equal
+"Table 5, page 318","Research and development, 1990, percent",3.01,3.013403,Research and development,,equal
+"Table 5, page 318","Research and development, 2017, percent",4.57,4.571880,Research and development,,equal

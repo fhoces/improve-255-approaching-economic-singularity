@@ -1,0 +1,9 @@
+  as it should: a changed pasted coefficient fails
+  as it should: a sample ending in 2017 fails
+  as it should: 99.5 years falls outside the bound
+  as it should: the true results pass
+  as it should: the whole run ends well on the true code
+  as it should: a script that stops ends the whole run with an error
+  as it should: no verdict of an earlier run is left behind
+  as it should: a sample ending in 2017 ends the whole run with an error
+TEST OF THE CHECKS PASSED

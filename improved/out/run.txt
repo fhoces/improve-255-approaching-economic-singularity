@@ -1,0 +1,194 @@
+workfile range 1929 to 2200; 16 series read
+DUM1990	series	9828	272	272	1929	2200	no	2014-06-04
+DUM2000	series	12442	272	272	1929	2200	no	2014-06-04
+KSHARE_ALL	series	15056	272	87	1929	2015	no	2016-10-06
+KSHARE_ALL_1960	series	19155	272	172	1929	2100	no	2014-06-11
+KSHARE_ALL_1970	series	21588	272	172	1929	2100	no	2014-06-11
+KSHARE_ALL_1980	series	24021	272	172	1929	2100	no	2014-06-11
+KSHARE_ALL_1990	series	26454	272	172	1929	2100	no	2014-06-11
+KSHARE_ALL_2000	series	28887	272	172	1929	2100	no	2014-06-11
+KSHARE_CORF	series	31320	272	272	1929	2200	no	2019-08-07
+KSHARE_CORP	series	33745	272	71	1948	2018	no	2019-08-07
+KSHARE_NATL	series	36089	272	71	1948	2018	no	2019-08-07
+KSHARE_PRIF	series	38433	272	203	1948	2150	no	2014-06-04
+KSHARE_PRIVBUS	series	40862	272	65	1948	2012	no	2014-06-04
+KSHARE_PRIVNFBUS	series	43206	272	67	1948	2014	no	2016-10-06
+RESID	series	45550	272	71	1948	2018	no	2019-08-07
+T	series	47894	272	272	1929	2200	no	2014-06-04
+FIG2	object type 79, not a series	54071						2019-08-07
+FIGSHARE	object type 79, not a series	57065						2016-10-06
+FIGSHARE2	object type 79, not a series	63034						2016-10-06
+FORE_SHARECORP	object type 79, not a series	76504						2019-08-07
+RESULTS	object type 13, not a series	77031						2014-06-11
+Table 3, later run: our numbers against the pasted ones (coefficient, t and R-squared, all digits)
+  R1 KSHARE_NATL  T            trend -0.000232058  break 1990 0.000000000  break 2000 0.000000000  largest relative gap 1.4e-14  equal
+  R2 KSHARE_NATL  T + DUM1990  trend -0.001516430  break 1990 0.003628265  break 2000 0.000000000  largest relative gap 5.0e-15  equal
+  R3 KSHARE_NATL  T + DUM2000  trend -0.000992084  break 1990 0.000000000  break 2000 0.004518336  largest relative gap 6.2e-15  equal
+  R4 KSHARE_CORP  T            trend -0.000154657  break 1990 0.000000000  break 2000 0.000000000  largest relative gap 7.2e-14  equal
+  R5 KSHARE_CORP  T + DUM1990  trend -0.001501386  break 1990 0.003804419  break 2000 0.000000000  largest relative gap 1.8e-14  equal
+  R6 KSHARE_CORP  T + DUM2000  trend -0.001059100  break 1990 0.000000000  break 2000 0.005376887  largest relative gap 2.0e-14  equal
+TABLE 3 CHECK PASSED
+ row      series    equation last_data_year slope_after_last_break
+  R1 KSHARE_NATL           T           2018             -0.0002321
+  R2 KSHARE_NATL T + DUM1990           2018              0.0021118
+  R3 KSHARE_NATL T + DUM2000           2018              0.0035263
+  R4 KSHARE_CORP           T           2018             -0.0001547
+  R5 KSHARE_CORP T + DUM1990           2018              0.0023030
+  R6 KSHARE_CORP T + DUM2000           2018              0.0043178
+ share_last_year fitted_last_year year_80 years_from_last_data years_from_2021
+          0.3771           0.3530      NA                   NA              NA
+          0.3771           0.3889    2213                  195             192
+          0.3771           0.3968    2133                  115             112
+          0.3098           0.2892      NA                   NA              NA
+          0.3098           0.3268    2224                  206             203
+          0.3098           0.3414    2125                  107             104
+ years_from_last_observed_share
+                             NA
+                          200.2
+                          119.9
+                             NA
+                          212.9
+                          113.5
+
+Break in 2000, by last year of the sample
+           series    sample slope_since_2000 year_80 years_from_last_data
+      KSHARE_NATL 1948-2012         0.004580    2103                   91
+      KSHARE_NATL 1948-2013         0.004577    2103                   90
+      KSHARE_NATL 1948-2014         0.004544    2104                   90
+      KSHARE_NATL 1948-2015         0.004344    2108                   93
+      KSHARE_NATL 1948-2016         0.004063    2116                  100
+      KSHARE_NATL 1948-2017         0.003777    2124                  107
+      KSHARE_NATL 1948-2018         0.003526    2133                  115
+      KSHARE_CORP 1948-2012         0.005718    2095                   83
+      KSHARE_CORP 1948-2013         0.005685    2095                   82
+      KSHARE_CORP 1948-2014         0.005649    2096                   82
+      KSHARE_CORP 1948-2015         0.005460    2099                   84
+      KSHARE_CORP 1948-2016         0.005155    2105                   89
+      KSHARE_CORP 1948-2017         0.004720    2114                   97
+      KSHARE_CORP 1948-2018         0.004318    2125                  107
+       KSHARE_ALL 1948-2012         0.004232    2111                   99
+       KSHARE_ALL 1948-2013         0.004218    2111                   98
+       KSHARE_ALL 1948-2014         0.004164    2112                   98
+       KSHARE_ALL 1948-2015         0.003946    2119                  104
+ KSHARE_PRIVNFBUS 1948-2012         0.004908    2098                   86
+ KSHARE_PRIVNFBUS 1948-2013         0.004785    2100                   87
+ KSHARE_PRIVNFBUS 1948-2014         0.004555    2105                   91
+   KSHARE_PRIVBUS 1948-2012         0.004552    2103                   91
+
+Other readings, not used
+ reading                                                                     
+ 0.54 as the whole yearly rise, from the corporate share of 2018             
+ 0.54 as the whole yearly rise, from the national share of 2018              
+ the last line of Table 3 as printed: national trend with the corporate break
+ years_from_2018 year_80
+ 91.17           2110   
+ 78.64           2097   
+ 89.00           2107   
+
+Stored forecasts of the workfile against our fitted paths
+ stored         
+ KSHARE_CORF    
+ KSHARE_ALL_1960
+ KSHARE_ALL_1970
+ KSHARE_ALL_1980
+ KSHARE_ALL_1990
+ KSHARE_ALL_2000
+ KSHARE_PRIF    
+ equation                                                                                       
+ R6: KSHARE_CORP on trend and break 2000, 1948-2018                                             
+ KSHARE_ALL on trend, 1960-2013                                                                 
+ KSHARE_ALL on trend, 1970-2013                                                                 
+ KSHARE_ALL on trend, 1980-2013                                                                 
+ KSHARE_ALL on trend, 1990-2013                                                                 
+ KSHARE_ALL on trend, 2000-2013                                                                 
+ not tied to a stored series; its slopes are -0.000186905 before 2000 and a break of 0.004887959
+ years     largest_gap  equal_6_decimals stored_year_80
+ 1929-2200 2.442491e-15  TRUE            2125          
+ 1960-2100 9.237027e-05 FALSE              NA          
+ 1970-2100 1.180714e-04 FALSE              NA          
+ 1980-2100 1.523616e-04 FALSE              NA          
+ 1990-2100 1.689805e-04 FALSE              NA          
+ 2000-2100 3.301574e-04 FALSE              NA          
+ 1948-2150           NA    NA            2101          
+
+Stored residuals against ours for R6: largest gap 5.0e-16
+Root mean squared error of R6: ours 0.013987, stored forecast report 0.013987
+Shares of rows 135 to 142 and 144 and Table 5: 861 values compared with the authors' stored results, 0 different. TABLE 5 CHECK PASSED
+  main         1960-2017                   1.456 percent a year,  139.5 years, 2157   information processing equipment plus intellectual property products (the authors' row 144)
+  other share  1960-2012                   1.524 percent a year,  135.6 years, 2148   typed column F of sheet Sheet1, 53 values with no label, read as 1960 to 2012
+  other share  1960-2017                   1.635 percent a year,  148.0 years, 2166   intellectual property products alone
+  other share  1960-2017                   1.131 percent a year,  279.8 years, 2297   information processing equipment alone
+  other period 1960-2012                   1.585 percent a year,  128.6 years, 2141   as main
+  other period 1990-2017                   0.431 percent a year,  471.8 years, 2489   as main
+  other period 1960-1990 rate, from 2017   2.380 percent a year,   85.4 years, 2103   as main
+Sheet1 column F against row 144, 1960 to 2012: largest relative gap 0.035 (the column looks like an earlier issue of the same series)
+Earlier run pasted in the workbook (cells H11:L16) against our regressions on the series the workfile holds today, sample 1948-2013
+ pasted_row   printed_2015_as    compared_with pasted_trend   our_trend
+         R1 Non-farm business       KSHARE_ALL  -0.00043264 -0.00043211
+         R2 Non-farm business       KSHARE_ALL  -0.00146699 -0.00146693
+         R3 Non-farm business       KSHARE_ALL  -0.00099721 -0.00099679
+         R4   Overall economy       KSHARE_ALL   0.00028523 -0.00043211
+         R5   Overall economy       KSHARE_ALL  -0.00031848 -0.00146693
+         R6   Overall economy       KSHARE_ALL  -0.00018691 -0.00099679
+         R1 Non-farm business KSHARE_PRIVNFBUS  -0.00043264  0.00024705
+         R2 Non-farm business KSHARE_PRIVNFBUS  -0.00146699 -0.00047745
+         R3 Non-farm business KSHARE_PRIVNFBUS  -0.00099721 -0.00030400
+         R4   Overall economy KSHARE_PRIVNFBUS   0.00028523  0.00024705
+         R5   Overall economy KSHARE_PRIVNFBUS  -0.00031848 -0.00047745
+         R6   Overall economy KSHARE_PRIVNFBUS  -0.00018691 -0.00030400
+ pasted_t    our_t pasted_break our_break
+  -3.7148  -3.7095    0.0000000 0.0000000
+ -13.9401 -13.9450    0.0035668 0.0035684
+  -9.6584  -9.6522    0.0052141 0.0052151
+   2.8447  -3.7095    0.0000000 0.0000000
+  -2.4013 -13.9450    0.0021838 0.0035684
+  -2.2023  -9.6522    0.0048880 0.0052151
+  -3.7148   2.3786    0.0000000 0.0000000
+ -13.9401  -3.6673    0.0035668 0.0024984
+  -9.6584  -3.7673    0.0052141 0.0050893
+   2.8447   2.3786    0.0000000 0.0000000
+  -2.4013  -3.6673    0.0021838 0.0024984
+  -2.2023  -3.7673    0.0048880 0.0050893
+
+Older stored forecasts KSHARE_ALL_1960 to _2000 (saved in June 2014, before KSHARE_ALL was last changed in October 2016)
+          stored our_sample stored_slope  our_slope largest_gap_to_2100
+ KSHARE_ALL_1960  1960-2012    2.744e-05 -4.292e-05           8.627e-03
+ KSHARE_ALL_1960  1960-2013    2.744e-05  2.816e-05           9.237e-05
+ KSHARE_ALL_1960  1960-2014    2.744e-05  9.468e-05           8.229e-03
+ KSHARE_ALL_1960  1960-2015    2.744e-05  1.388e-04           1.362e-02
+ KSHARE_ALL_1970  1970-2012    7.331e-04  6.625e-04           8.178e-03
+ KSHARE_ALL_1970  1970-2013    7.331e-04  7.341e-04           1.181e-04
+ KSHARE_ALL_1970  1970-2014    7.331e-04  7.987e-04           7.600e-03
+ KSHARE_ALL_1970  1970-2015    7.331e-04  8.306e-04           1.127e-02
+ KSHARE_ALL_1980  1980-2012    1.226e-03  1.139e-03           9.498e-03
+ KSHARE_ALL_1980  1980-2013    1.226e-03  1.227e-03           1.524e-04
+ KSHARE_ALL_1980  1980-2014    1.226e-03  1.303e-03           8.369e-03
+ KSHARE_ALL_1980  1980-2015    1.226e-03  1.324e-03           1.065e-02
+ KSHARE_ALL_1990  1990-2012    1.895e-03  1.782e-03           1.160e-02
+ KSHARE_ALL_1990  1990-2013    1.895e-03  1.897e-03           1.690e-04
+ KSHARE_ALL_1990  1990-2014    1.895e-03  1.982e-03           8.944e-03
+ KSHARE_ALL_1990  1990-2015    1.895e-03  1.963e-03           7.003e-03
+ KSHARE_ALL_2000  2000-2012    3.155e-03  3.009e-03           1.398e-02
+ KSHARE_ALL_2000  2000-2013    3.155e-03  3.151e-03           3.302e-04
+ KSHARE_ALL_2000  2000-2014    3.155e-03  3.203e-03           4.620e-03
+ KSHARE_ALL_2000  2000-2015    3.155e-03  2.987e-03           1.592e-02
+
+The yearly rise printed in 2015
+ pasted_row break_alone_percent trend_plus_break_percent printed_2015_percent
+         R2              0.3567                   0.2100                 0.21
+         R3              0.5214                   0.4217                 0.42
+         R5              0.2184                   0.1865                 0.19
+         R6              0.4888                   0.4701                 0.47
+ printed_is_trend_plus_break stored_forecast_reaches_80
+                        TRUE                         NA
+                        TRUE                         NA
+                        TRUE                         NA
+                        TRUE                       2101
+(a) Table 3: our coefficients equal the authors' pasted results, all digits: yes
+(a) Table 3 of the article: 19 of 20 printed numbers equal at the printed digits; Overall economy, line 1, t of trend: printed 1.97, ours -1.968773, equal but for the sign
+(a) Table 5 of the article: 24 of 24 printed numbers equal at the printed digits
+(b) Fitted path equals the authors' stored forecast of August 2019, 1929-2200, to 6 decimals: yes (largest gap 2.4e-15)
+(c) Test 3, corporate sector (main: the regression with +0.54 percent): typed '> 100 years', ours 107.0 years: inside the bound
+(c) Test 3, overall economy: typed '> 100 years', ours 115.0 years: inside the bound
+(c) Test 5: typed '> 100 years', ours 139.5 years: inside the bound
+RESULT: all three conditions of the proposed match rule hold

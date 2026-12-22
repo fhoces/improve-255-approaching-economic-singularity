@@ -1,0 +1,8 @@
+(a) Table 3: our coefficients equal the authors' pasted results, all digits: yes
+(a) Table 3 of the article: 19 of 20 printed numbers equal at the printed digits; Overall economy, line 1, t of trend: printed 1.97, ours -1.968773, equal but for the sign
+(a) Table 5 of the article: 24 of 24 printed numbers equal at the printed digits
+(b) Fitted path equals the authors' stored forecast of August 2019, 1929-2200, to 6 decimals: yes (largest gap 2.4e-15)
+(c) Test 3, corporate sector (main: the regression with +0.54 percent): typed '> 100 years', ours 107.0 years: inside the bound
+(c) Test 3, overall economy: typed '> 100 years', ours 115.0 years: inside the bound
+(c) Test 5: typed '> 100 years', ours 139.5 years: inside the bound
+RESULT: all three conditions of the proposed match rule hold

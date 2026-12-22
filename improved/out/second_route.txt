@@ -1,0 +1,16 @@
+  R1 trend: -0.000232058195 and -0.000232058195 equal
+  R2 trend: -0.00151642983 and -0.00151642983 equal
+  R2 break: 0.0036282647 and 0.0036282647 equal
+  R2 year of 80 percent: 2213 and 2213 equal
+  R3 trend: -0.000992084189 and -0.000992084189 equal
+  R3 break: 0.00451833635 and 0.00451833635 equal
+  R3 year of 80 percent: 2133 and 2133 equal
+  R4 trend: -0.000154657392 and -0.000154657392 equal
+  R5 trend: -0.00150138596 and -0.00150138596 equal
+  R5 break: 0.00380441891 and 0.00380441891 equal
+  R5 year of 80 percent: 2224 and 2224 equal
+  R6 trend: -0.00105909955 and -0.00105909955 equal
+  R6 break: 0.00537688697 and 0.00537688697 equal
+  R6 year of 80 percent: 2125 and 2125 equal
+  Test 5 years: 139.52 and 139.52 equal
+SECOND ROUTE PASSED
