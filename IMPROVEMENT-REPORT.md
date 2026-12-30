@@ -5,8 +5,8 @@
 | Study | Are We Approaching an Economic Singularity? Information Technology and the Future of Economic Growth |
 | Authors | William D. Nordhaus, 2021 |
 | Version used | American Economic Journal: Macroeconomics 13(1), January 2021, pages 299-332, https://doi.org/10.1257/mac.20170105, read in the journal PDF on the author's own site (https://williamdnordhaus.com/files/williamdnordhaus/files/singularity-2021.pdf) |
-| Census score before | 4 of 7: licensed software, needs EViews |
-| Census score after | 6 of 7: our code, run on the author's processed data, agrees with the main output under a match rule proposed by the census project; marks "our code", "data processed by the author", "80 percent threshold taken as printed", "verdict words taken as typed" |
+| Census score before | 3 of 6: licensed software, needs EViews |
+| Census score after | 5 of 6: our code, run on the author's processed data, agrees with the main output under a match rule proposed by the census project; marks "our code", "data processed by the author", "80 percent threshold taken as printed", "verdict words taken as typed" |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 21 November 2026) and two agents on Claude Opus 5.6 (the first: code, checks and report; the second: the check of the work and corrections), under the census project's improvement protocol |
 | Cost | 4.15 dollars at API list prices: 2.87 for the code and its checks and 1.28 for the second check, both of 22 December |
